@@ -1,0 +1,35 @@
+{
+    "name": "ouredu/national-id-validator",
+    "description": "Laravel package to validate national IDs for Egypt, Saudi Arabia, and UAE",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ouredu\\NationalIdValidator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ouredu\\NationalIdValidator\\NationalIdValidatorServiceProvider"
+            ],
+            "aliases": {
+                "NationalIdValidator": "Ouredu\\NationalIdValidator\\Facades\\NationalIdValidator"
+            }
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "illuminate/support": "^9.0|^10.0|^11.0",
+        "illuminate/database": "^9.0|^10.0|^11.0",
+        "illuminate/http": "^9.0|^10.0|^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "orchestra/testbench": "^8.0|^9.0",
+        "mockery/mockery": "^1.5",
+        "friendsofphp/php-cs-fixer": "^3.0"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
